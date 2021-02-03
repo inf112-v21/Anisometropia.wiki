@@ -8,4 +8,4 @@ Lagleder - Bjørnar; gode kodeferdigheter og kommunikasjon, evner å organisere 
 Lagmedarbeidere - Felix, Henriette, Lazar, Petter; da prosjektet ikke er så omfattende vurderer vi at vi ikke behøver flere ulike roller for resten av laget
 
 
-Kanban virker mest fristende foreløpig.
+Kanban virker mest fristende (men vi prøver å være fleksible foreløpig).

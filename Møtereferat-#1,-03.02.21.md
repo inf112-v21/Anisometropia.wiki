@@ -4,15 +4,11 @@
 Lazar, Petter, Felix, Bjørnar, Henriette
 
 **Erfaring:**
-
-Bjørnar - Diverse kodefag + litt små spill
-
-Felix - Diverse kodefag
-
-Henriette - Diverse kodefag
-
-Lazar - Diverse kodefag
-Petter - Diverse kodefag
+*Bjørnar - Diverse kodefag + litt små spill
+*Felix - Diverse kodefag
+*Henriette - Diverse kodefag
+*Lazar - Diverse kodefag
+*Petter - Diverse kodefag
 
 **Arbeidsroller:**
 Lagleder - Bjørnar; gode kodeferdigheter og kommunikasjon, evner å organisere gruppen på det tekniske.

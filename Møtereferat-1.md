@@ -1,3 +1,4 @@
-Til stede: Lazar, Petter, Felix, Bjørnar (Henriette komme snart!)
+Til stede: Lazar, Petter, Felix, Bjørnar, Henriette
 
-Fordeler arbeidsroller
+- Fordeler arbeidsroller
+- Tester ut Code with Me i IntelliJ

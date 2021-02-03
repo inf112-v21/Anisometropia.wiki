@@ -4,6 +4,7 @@
 Lazar, Petter, Felix, Bjørnar, Henriette
 
 **Erfaring:**
+
 Bjørnar - Diverse kodefag + litt små spill
 
 Felix - Diverse kodefag
@@ -11,7 +12,6 @@ Felix - Diverse kodefag
 Henriette - Diverse kodefag
 
 Lazar - Diverse kodefag
-
 Petter - Diverse kodefag
 
 **Arbeidsroller:**

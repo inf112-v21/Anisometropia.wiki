@@ -2,6 +2,7 @@
 Til stede: Lazar, Petter, Felix, Bjørnar, Henriette
 
 Erfaring:
+
 Bjørnar - Diverse kodefag + litt små spill
 Felix - Diverse kodefag
 Henriette - Diverse kodefag

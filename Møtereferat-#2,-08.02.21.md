@@ -1,9 +1,9 @@
 **Tilstede: Lazar, Petter, Felix, Henriette, Bjørnar**
 
 Lazar viser oss hvordan vi skal legge til Issues (fra Todos i Projects på GitHub)
-- add Todos to Issues
-- assign tasks (to people)
-- possible to add milestones
+* add Todos to Issues
+* assign tasks (to people)
+* possible to add milestones
 
 - kodepunkter 1 til 5 (for MVP) er stort sett ferdig, så vi ønsker å fokusere på dokumentasjon til neste innlevering (12.02)
 

@@ -1,6 +1,6 @@
 **Til stede:** Lazar, Petter, Felix, Henriette, Bjørnar (alle)
 
-Lazar viser oss hvordan vi skal legge til Issues (fra Todos i Projects på GitHub)
+* Lazar viser oss hvordan vi skal legge til Issues (fra Todos i Projects på GitHub)
 > > * add Todos to Issues
 > > * assign tasks (to people)
 > > * possible to add milestones

@@ -1,5 +1,3 @@
-03.02.21
-
 **Til stede:** Lazar, Petter, Felix, Bjørnar, Henriette (alle)
 
 **Erfaring:**

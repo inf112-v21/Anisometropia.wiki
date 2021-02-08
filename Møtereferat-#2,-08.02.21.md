@@ -7,3 +7,7 @@
 - kode er stort sett ferdig, så vi ønsker å fokusere på dokumentasjon til neste innlevering (12.02)
 
 - vi går bort i fra å ha en lagleder, og istedenfor dele oss inn i konkrete arbeidsoppgaver
+
+- vi deler inn arbeid
+* Henriette og Bjørnar: multiplayer
+* 

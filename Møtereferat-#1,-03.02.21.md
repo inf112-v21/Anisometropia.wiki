@@ -1,7 +1,6 @@
 03.02.21
 
-**Til stede:**
-Lazar, Petter, Felix, Bjørnar, Henriette
+**Til stede:** Lazar, Petter, Felix, Bjørnar, Henriette (alle)
 
 **Erfaring:**
 * Bjørnar - Diverse kodefag + litt små spill

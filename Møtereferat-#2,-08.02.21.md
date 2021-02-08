@@ -8,6 +8,6 @@
 
 - vi går bort i fra å ha en lagleder, og istedenfor dele oss inn i konkrete arbeidsoppgaver
 
-- vi deler inn arbeid
+- vi deler inn arbeid:
 * Henriette og Bjørnar: multiplayer
-* 
+* test: test

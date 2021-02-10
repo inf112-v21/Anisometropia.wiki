@@ -11,4 +11,4 @@
 > * Felix får overordnet ansvar for brukerhistorier
 > * Lazar får overordnet ansvar for tester
 > * Bjørnar får oversiktlig ansvar for spillmekanisme
-> * Petter får...
+> * Petter får ansvar for kodeverifikasjon (modularity, single responsibility principle, magic numbers)

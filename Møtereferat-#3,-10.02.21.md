@@ -12,3 +12,7 @@
 > > * Lazar får overordnet ansvar for tester
 > > * Bjørnar får oversiktlig ansvar for spillmekanisme
 > > * Petter får ansvar for kodeverifikasjon (modularity, single responsibility principle, magic numbers)
+
+* Rune informerer oss om at flerspiller-funksjonalitet kun behøver å fungerer på LAN/WLAN
+
+* Vi  blir enige om  å ha et lite møte neste dag for å ferdigstille innleveringen vår, som skal leveres 12.02

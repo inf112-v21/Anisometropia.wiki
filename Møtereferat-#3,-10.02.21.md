@@ -7,11 +7,11 @@
 * Petter begynner å se på Travis
 
 * Vi omfordeler roller
-> > - Henriette tar over som lagleder
-> > - Felix får overordnet ansvar for brukerhistorier
-> > - Lazar får overordnet ansvar for tester
-> > - Bjørnar får oversiktlig ansvar for spillmekanisme
-> > - Petter får ansvar for kodeverifikasjon (modularity, single responsibility principle, magic numbers)
+> > * Henriette tar over som lagleder
+> > * Felix får overordnet ansvar for brukerhistorier
+> > * Lazar får overordnet ansvar for tester
+> > * Bjørnar får oversiktlig ansvar for spillmekanisme
+> > * Petter får ansvar for kodeverifikasjon (modularity, single responsibility principle, magic numbers)
 
 * Rune informerer oss om at flerspiller-funksjonalitet kun behøver å fungere på LAN/WLAN
 

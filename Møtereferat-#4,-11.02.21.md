@@ -6,4 +6,4 @@
 
 * Vi vurderer å dele opp og utvide dokumentasjon av brukerhistoriene
 
-* Blir et kortere møte enn vanligvis - vi er stort sett fornøyde med innlevering per nå
+* Blir et kortere møte enn vanligvis - vi er stort sett fornøyde med innleveringen per nå

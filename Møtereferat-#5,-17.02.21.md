@@ -7,3 +7,4 @@
 > * robot-klassen
 
 - Vi legger til funksjonalitet for at spiller dør når man går ut av brettet
+- Vi tenker at neste møtet har vi en liten "presentasjon" av arbeidet vi har gjort til da (alle har en klasse vi skal jobbe med)

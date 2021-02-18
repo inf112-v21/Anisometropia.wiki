@@ -7,7 +7,7 @@
 > > * robot-klassen
 
 - Vi legger til funksjonalitet for at spiller dør når man går ut av brettet
-- Vi ser for oss at neste møtet skal vi ha en liten "presentasjon" av arbeidet vi har gjort til da (alle har fått tildelt arbeidsoppgave)
+- Vi ser for oss at på neste møtet så skal vi ha en liten "presentasjon" av arbeidet vi har gjort til da (alle har fått tildelt arbeidsoppgave)
 
 - Rune forteller at Siv vil ha en forelesning om flerspiller-delen, så vi velger å vente med å implementere dette
 - Bjørnar og Henriette, som skulle se på flerspiller-delen, velger å se på andre ting:

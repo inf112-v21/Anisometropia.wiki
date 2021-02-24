@@ -19,10 +19,10 @@
 
 - Vi tildeler arbeidsoppgaver:
 > > - Lazar jobber med multiplayer
-> > - Petter jobber med entities
-> > - Henriette jobber med Damage indicator (evt. også PowerDown)
-> > - Felix jobber med kort/kortregistrering
-> > - Bjørnar jobber med å vise Damage Indicator/PowerDown/Cards på skjerm
+> > - Petter jobber med Entities
+> > - Henriette jobber med Damage Indicator (evt. også Power Down)
+> > - Felix jobber med Card/Card Registering
+> > - Bjørnar jobber med å vise Damage Indicator/Power Down/Cards på skjerm
 
 - Vi avtaler å ha nytt møte på mandag (01.03) kl. 14:15
 

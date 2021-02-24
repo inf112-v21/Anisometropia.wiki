@@ -4,7 +4,16 @@
 
 - Vi bestemmer oss for å øke størrelse på skjermvinduet
 
-- Vi går gjennom svar på Oblig 1
+- Vi går gjennom retting på Oblig 1
+
+- Viktige punkt å legge merke til før neste innlevering:
+
+> > - vi må ta bilde av "Project board", og levere med innleveringen
+> > - utvikler er ikke bruker, derfor skal brukerhistorier ikke inneholde "som utivkler ..."
+> > - vi mangler arbeidsoppgaver (har blitt trukket 5 poeng for dette)
+- her bestemmer vi oss for å skrive arbeidskriterie og arbeidsoppgave under "Comments" på nye "Issues"
+> > - vi mangler dokumentasjon på hvordan kjøre programmet vårt (mye trekk)
+> > - manuelle tester må skrives korrekt (bruksanvisning i koden)
 
 - Ettersom Lazar har erfaring med Java socket (client/server)
 

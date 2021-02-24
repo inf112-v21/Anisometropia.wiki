@@ -24,7 +24,7 @@
 > > - Felix jobber med Card/Card Registering
 > > - Bjørnar jobber med å vise Damage Indicator/Power Down/Cards på skjerm
 
-- Vi avtaler å ha nytt møte på mandag (01.03) kl. 14:15
+**- Vi avtaler å ha nytt møte på mandag (01.03) kl. 14:15**
 
 
 

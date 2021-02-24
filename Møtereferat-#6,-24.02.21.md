@@ -1,4 +1,4 @@
-**Til stede:**
+**Til stede:** Petter, Bjørnar, Felix, Lazar, Henriette (alle)
 
 - Vi går gjennom hva alle har gjort siden sist møte
 

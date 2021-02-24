@@ -15,7 +15,7 @@
 > > - vi mangler dokumentasjon på hvordan kjøre programmet vårt (mye trekk)
 > > - manuelle tester må skrives korrekt (bruksanvisning i koden)
 
-- Ettersom Lazar har erfaring med Java socket (client/server)
+- Ettersom Lazar har erfaring med Java socket (client/server) tar han over denne oppgaven
 
 - Vi tildeler arbeidsoppgaver:
 > > - Lazar jobber med multiplayer

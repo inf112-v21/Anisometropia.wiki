@@ -12,7 +12,7 @@
 > > - utvikler er ikke bruker, derfor skal brukerhistorier ikke inneholde "som utivkler ..."
 > > - vi mangler arbeidsoppgaver (har blitt trukket 5 poeng for dette)
 > > > > - vi bestemmer oss for å skrive arbeidskriterie og arbeidsoppgave under "Comments" på "Issues"
-> > - vi mangler dokumentasjon på hvordan kjøre programmet vårt (mye trekk)
+> > - vi mangler dokumentasjon på hvordan å kjøre programmet vårt (mye trekk)
 > > - manuelle tester må skrives korrekt (bruksanvisning i koden)
 
 - Ettersom Lazar har erfaring med Java socket (client/server) tar han over denne oppgaven

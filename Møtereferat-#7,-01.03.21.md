@@ -12,4 +12,4 @@
 
 - Lazar skal se på multiplayer (flere datamaskiner) til onsdag (tar en vurdering på om vi kan klare det til innleveringsfrist)
 
-- Alle må huske å oppdatere Project board (brukerhistorie, arbeidskriterie og arbeidsoppgave) samt lage tester på sine egne metoder
+- Til neste møte: oppdatere Project board (brukerhistorie, arbeidskriterie og arbeidsoppgave) samt lage tester på sine egne metoder

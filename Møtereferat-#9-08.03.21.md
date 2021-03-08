@@ -1,4 +1,4 @@
-Til stede: Bjørnar, Henriette, Lazar, Petter,
+Til stede: Bjørnar, Henriette, Lazar, Petter, Felix (alle)
 
 
 - Travis fungerer igjen

@@ -1,1 +1,1 @@
-Tilstedet:
+Til stede: Bjørnar, Henriette, Lazar, Petter,

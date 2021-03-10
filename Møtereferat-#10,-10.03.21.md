@@ -12,6 +12,6 @@
 - Bjørnar lufter en tanke:
 > > - pga. å være mest mulig effektive har vi hver uke splittet oss opp
 > > - alle legger til sin egen kode, men det blir kanskje lite feedback/kodekontroll
-> > - dette har fungert bra til nå, men vi bør være obs på muligheten for at enkelte ikke henger helt med
+> > - dette har fungert bra til nå, men vi bør være obs på at vi ikke kommer i en situasjon hvor enkelte ikke henger helt med
 
-- neste møte blir onsdag (ordinær møtetid)
+- Neste møte blir onsdag (ordinær møtetid)

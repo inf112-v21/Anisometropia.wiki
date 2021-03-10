@@ -1,6 +1,6 @@
 **Til stede:** Bjørnar, Felix, Petter, Lazar, Henriette (alle)
 
-- Vi snakker om vår neste utfordring: multiplayer
+- Vi snakker om vår neste utfordring: _multiplayer_
 
 **Ukens arbeidsoppgaver:**
 > > - Lazar ønsker en person til å hjelpe seg på multiplayer - dette blir Henriette

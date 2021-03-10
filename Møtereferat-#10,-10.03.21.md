@@ -10,5 +10,7 @@
 
 - Vi blir enige om å ta en Code With Me-session neste møte (vi har enda ikke prøvd dette)
 - Bjørnar lufter en tanke:
-* * - pga. å være mest mulig effektive har vi være uke splittet oss opp
-* * - dette har fungert bra til nå, men vi bør være obs på muligheten for at enkelte ikke henger helt med
+> > - pga. å være mest mulig effektive har vi være uke splittet oss opp
+> > - dette har fungert bra til nå, men vi bør være obs på muligheten for at enkelte ikke henger helt med
+
+- neste møte blir onsdag (ordinær møtetid)

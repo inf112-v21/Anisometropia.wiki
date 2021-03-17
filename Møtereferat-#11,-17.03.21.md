@@ -5,7 +5,7 @@
 - Vi går gjennom Oblig-2-rettingen (124/125 poeng, så vi sier oss fornøyd!)
 
 - Forbedringer til neste oblig-innlevering:
-> > - Bedre forklaring på hvordan å kjøre spillet: Hvordan kjøres main.java hvis man ikke har en IDE? Kan man bruke en kommando i terminalen?
+> > - Bedre forklaring på hvordan å kjøre spillet. Hvordan kjøres main.java hvis man ikke har en IDE? Kan man bruke en kommando i terminalen?
 > > - Klassediagram skal ikke inneholde getters og setters
 > > - ConveyorBelts og Laser fra assets burde være Enums
 

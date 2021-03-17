@@ -1,4 +1,4 @@
-**Til stede:** Bjørnar, Felix, Petter, Lazar, Henriette (alle)
+**Til stede:** Bjørnar, Felix, Henriette, Petter, Lazar (alle)
 
 - Vi snakker om hva vi har gjort siden sist
 

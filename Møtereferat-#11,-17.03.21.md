@@ -8,6 +8,11 @@
 
 - Mtp. tidsbruk er det kanskje unødvendig at alle 5 jobber på samme problem, og er nok bedre om vi har forberedt oss på det problemet vi skal jobbe med
 
-- Vi avtaler hva alle skal jobbe med til neste gang
+- Vi avtaler hva alle skal jobbe med til neste gang:
+
+> > - Lazar og Henriette: multiplayer
+> > - Petter: vegger og lasere (og hvordan de snakker mer Player.java)
+> > - Bjørnar: spillere må ha forskjellig grafikk (ikke gøy når alle spillere ser like ut)
+> > - Felix: ordne med hvordan RegisterCards lager og bruker Texture
 
 - Vi tar kanskje et ekstra-møte neste mandag, men om det ikke blir nevnt på Discord så blir neste møte onsdag (ordinær møtetid)

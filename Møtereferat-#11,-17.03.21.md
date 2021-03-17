@@ -4,12 +4,18 @@
 
 - Vi går gjennom Oblig-2-rettingen (124/125 poeng, så vi sier oss fornøyd!)
 
+- Forbedringer til neste oblig-innlevering:
+> > - Hvordan laster man ned spillet? Hvordan kjøres main.java hvis man ikke har en IDE? Kan man bruke en kommando i terminalen?
+
+> > - Klassediagram skal ikke inneholde getters og setters
+
+> > - ConveyorBelts og Laser fra assets burde være Enums
+
 - Som planlagt på sist møte, tar vi en Code With Me-session (jobber med at spillere må ikke kunne gå gjennom vegger)
 
 - Mtp. tidsbruk er det kanskje unødvendig at alle 5 jobber på samme problem, og er nok bedre om vi har forberedt oss på det problemet vi skal jobbe med
 
 - Vi avtaler hva alle skal jobbe med til neste gang:
-
 > > - Lazar og Henriette: multiplayer
 > > - Petter: vegger og lasere (og hvordan de snakker mer Player.java)
 > > - Bjørnar: spillere må ha forskjellig grafikk (ikke gøy når alle spillere ser like ut)

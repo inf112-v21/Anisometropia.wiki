@@ -6,9 +6,7 @@
 
 - Forbedringer til neste oblig-innlevering:
 > > - Hvordan laster man ned spillet? Hvordan kjøres main.java hvis man ikke har en IDE? Kan man bruke en kommando i terminalen?
-
 > > - Klassediagram skal ikke inneholde getters og setters
-
 > > - ConveyorBelts og Laser fra assets burde være Enums
 
 - Som planlagt på sist møte, tar vi en Code With Me-session (jobber med at spillere må ikke kunne gå gjennom vegger)

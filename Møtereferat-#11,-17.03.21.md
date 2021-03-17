@@ -2,7 +2,7 @@
 
 - Vi viser og forklarer det vi har gjort siden sist
 
-- Vi går gjennom Oblig-2-rettingen (124/125, så vi sier oss fornøyd!)
+- Vi går gjennom Oblig-2-rettingen (124/125 poeng, så vi sier oss fornøyd!)
 
 - Som planlagt på sist møte, tar vi en Code With Me-session (jobber med at spiller må ikke kunne gå gjennom vegger)
 

@@ -11,11 +11,11 @@
 
 - Som planlagt på sist møte, tar vi en Code With Me-session (jobber med at spillere må ikke kunne gå gjennom vegger)
 
-- Mtp. tidsbruk er det kanskje unødvendig at alle 5 jobber på samme problem, og er nok bedre om vi har forberedt oss på det problemet vi skal jobbe med
+- Lærdom fra Code With Me-session: mtp. tidsbruk er det kanskje unødvendig at alle 5 jobber på samme problem, og er nok bedre om vi har forberedt oss på det problemet vi skal jobbe med
 
 - Vi avtaler hva alle skal jobbe med til neste gang:
 > > - Lazar og Henriette: multiplayer
-> > - Petter: vegger og lasere (og hvordan de snakker mer Player.java)
+> > - Petter: vegger og lasere (og hvordan de snakker med Player.java)
 > > - Bjørnar: spillere må ha forskjellig grafikk (ikke gøy når alle spillere ser like ut)
 > > - Felix: ordne med hvordan RegisterCards lager og bruker Texture
 

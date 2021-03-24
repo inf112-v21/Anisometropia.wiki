@@ -10,4 +10,4 @@
 - Henriette og Lazar orienterer oss om fremgang på multiplayer-funksjonalitet (flere datamaskiner)
 - > > De skal jobbe senere i dag, og håper å få det i gang, de har problemer med at spillet krasjer
 
-**- Nytt møte i morgen kl. 12:00 (torsdag)!**
+**- Nytt møte i morgen kl. 12:15 (torsdag)!**

@@ -1,0 +1,1 @@
+Tilstedet: Petter, Bjørnar, Felix, Henriette

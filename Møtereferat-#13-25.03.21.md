@@ -1,4 +1,4 @@
-**Til stede:** Bjørnar, Petter, Felix, Henriette
+**Til stede:** Henriette, Bjørnar, Felix, Petter
 
 - Vi ser på hvilke endringer som er gjort i koden siden sist og utbedrer
 - Det blir oppdaget en bug hvor spiller fjerne hull den går over, dette blir fikset

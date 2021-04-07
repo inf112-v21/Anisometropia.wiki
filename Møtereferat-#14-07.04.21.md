@@ -2,11 +2,11 @@
 
 - vi går gjennom hva vi har gjort siden sist
 
-- vi arbeider med P2P-implementasjon
+- vi arbeider med P2P-implementasjon, en del utfordringer her
 
 - vi avtaler hva alle skal gjøre til neste gang:
 > > - Henriette jobber med multiplayer
-> > - Petter skal se på Pushers/spillere kan dytte hverandre
+> > - Petter skal se på "pushers" og mulighet for at spillere kan dytte hverandre
 > > - Bjørnar skal se på AI
 > > - Felix skal gjøre endringer i ControlScreen.java
 

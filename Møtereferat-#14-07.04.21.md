@@ -1,1 +1,1 @@
-*Til stede:* Petter, Felix, Bjørnar, Henriette
+**Til stede:** Petter, Felix, Bjørnar, Henriette

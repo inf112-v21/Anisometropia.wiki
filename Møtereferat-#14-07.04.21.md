@@ -10,5 +10,6 @@
 > > - Bjørnar skal se på AI
 > > - Felix skal gjøre endringer i ControlScreen.java
 
+***
 
 **Neste møte blir mandag kl. 14:00!**

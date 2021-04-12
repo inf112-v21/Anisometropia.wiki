@@ -7,6 +7,6 @@
     * Grafiske elementer ved venting på andre brukere.
 
 **Til neste gang:**
-    -
-    -
-    -
+    *
+    *
+    *

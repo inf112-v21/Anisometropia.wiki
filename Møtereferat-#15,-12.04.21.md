@@ -6,7 +6,7 @@
     * Hvilken informasjon skal sendes og mottas.
     * Grafiske elementer ved venting på andre brukere.
 
-- Til neste gang:
+**Til neste gang:**
     -
     -
     -

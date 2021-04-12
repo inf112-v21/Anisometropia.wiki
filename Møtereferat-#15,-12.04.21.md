@@ -8,6 +8,6 @@
 
 **Til neste gang:**
 
-    *
-    *
-    *
+    * Bjørnar jobber med AI
+    * Petter jobber med collision mellom spillere
+    * Henriette, Lazar & Felix fortsetter arbeidet med MultiPlayer

@@ -6,9 +6,9 @@
 
 - Vi jobber videre på multiplayer (p2p) sammen.
 
-- (p2p) Å legge til "playerID" har løsnet ting opp
+- Å legge til "playerID" har løsnet ting opp på p2p
 
-- (p2p) Sitter igjen med problemer å få p2p og spill-logikk (kø -> kortvalg -> kortutførelse)
+- Sitter igjen med problemer å få p2p og spill-logikk (kø -> kortvalg -> kortutførelse)
 
 
 ***

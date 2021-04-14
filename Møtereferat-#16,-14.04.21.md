@@ -8,7 +8,7 @@
 
 
 ***
-> Til neste gang:
+**Arbeidsoppgaver til neste møte:**
 > > Henriette/Bjørnar/Felix på multiplayer
 > > Lazar på tester (evt. multiplayer)
 > > Petter på player collisions

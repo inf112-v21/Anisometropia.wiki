@@ -1,1 +1,1 @@
-**Til stede:** Petter, Felix, Bjørnar, Lazar
+**Til stede:** Petter, Felix, Bjørnar, Lazar, Henriette (alle)

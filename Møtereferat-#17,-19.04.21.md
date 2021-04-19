@@ -7,7 +7,7 @@
 
 ***
 
-> > **Til neste gang:**
+**Til neste gang:**
 > > - Henriette skal legge til ny grafikk av spillkortene, samt implementere grafikk-endring på PowerDown-knapp
 > > - Lazar skal se på Multiplayer
 > > - Bjørnar skal fikse på OnNetSetupScreen.java

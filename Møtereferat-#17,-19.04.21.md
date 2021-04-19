@@ -8,8 +8,8 @@
 ***
 
 **Til neste gang:**
-> > - Henriette skal legge til ny grafikk av spillkortene, samt implementere grafikk-endring på PowerDown-knapp
-> > - Lazar skal se på Multiplayer
-> > - Bjørnar skal fikse på OnNetSetupScreen.java
+> > - Henriette skal legge til ny grafikk av spillkortene, samt implementere grafikkendring på PowerDown-knappen
+> > - Lazar skal se på Multiplayer (prøve å få til at Host kan godta flere Clients)
+> > - Bjørnar skal fikse på OnNetSetupScreen.java slik at spillere ikke heter "localhost" og "59990"
 > > - Petter skal fortsette å utvikle Player collisions, samt Laser
 > > - Felix skal fikse PowerDown for Multiplayer

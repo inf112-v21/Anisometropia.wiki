@@ -1,1 +1,1 @@
-**Til stede:**
+**Til stede:** Bjørnar, Petter

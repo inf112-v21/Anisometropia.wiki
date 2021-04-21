@@ -1,1 +1,1 @@
-**Til stede:** Bjørnar, Petter
+**Til stede:** Bjørnar, Petter, Felix, Lazar

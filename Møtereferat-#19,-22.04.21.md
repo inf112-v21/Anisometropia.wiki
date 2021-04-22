@@ -1,4 +1,4 @@
-##Til stedet: Bjørnar, Felix, Henriette, Lazar, Petter (alle)
+**Til stedet:** Bjørnar, Felix, Henriette, Lazar, Petter (alle)
 
 _**Sjekker at koden kjører fint med minst mulig bugs:**_
 > * bug hvor spilleren kunne dytte en spiller inn i en annen dersom det var en vegg i veien. - nå fikset

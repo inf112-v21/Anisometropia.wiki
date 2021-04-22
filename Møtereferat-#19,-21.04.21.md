@@ -1,6 +1,6 @@
 ##Til stedet: Bjørnar, Felix, Henriette, Lazar, Petter (alle)
 
-**Sjekker at koden kjører fint med minst mulig bugs.**
+_**Sjekker at koden kjører fint med minst mulig bugs:**_
 * Bug hvor spilleren kunne dytte en spiller inn i en annen dersom det var en vegg i veien. - nå fikset.
 * Feil upgradecard til nye upgrades - nå fikset.
 * Testene vil ikke kjøre riktig - nå fikset (null pointer i flag)

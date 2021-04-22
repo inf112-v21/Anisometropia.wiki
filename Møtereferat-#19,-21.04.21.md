@@ -5,9 +5,13 @@ _**Sjekker at koden kjører fint med minst mulig bugs:**_
 > * Feil upgradecard til nye upgrades - nå fikset
 > * Testene vil ikke kjøre riktig - nå fikset (null pointer i flag)
 
-**Skal se på dokumentet og få dette ferdig ILA dagen.**
+***
 
-**Jobber sammen om kode**
+_**Skal se på dokumentet og få dette ferdig ILA dagen.**_
+
+***
+
+_**Jobber sammen om kode**_
 > * implementasjon
 > * leting etter bugs
 > * utbedring av kode

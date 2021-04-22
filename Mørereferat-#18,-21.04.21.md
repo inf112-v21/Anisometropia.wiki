@@ -1,0 +1,1 @@
+Til stedet: Bjørnar, Petter, Felix, Lazar, Henriette (alle)
